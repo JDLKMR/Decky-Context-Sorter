@@ -1,0 +1,11 @@
+{
+  "name": "Context Sorter",
+  "author": "JD",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["utility"],
+    "description": "Reorder, rename, and hide entries in your context menu, including ones added by plugins.",
+    "image": ""
+  }
+}
